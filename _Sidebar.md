@@ -13,3 +13,4 @@
 **Quick Links**
 - [GitHub Repository](https://github.com/VibeCodingBeLike/wallpaper-engine-hotswap)
 - [Default Config Template](https://github.com/VibeCodingBeLike/wallpaper-engine-hotswap/blob/main/config.example.toml)
+---
