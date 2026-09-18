@@ -14,31 +14,31 @@ This wiki provides comprehensive documentation for configuring every feature and
    - TOML syntax guidelines and flexible boolean values.
    - Legacy configuration migration.
 
-2. **[[Theme & Styling (`[theme]` & `[style]`)|Theme-and-Styling]]**
+2. **[[Theme & Styling|Theme-and-Styling]]** (`[theme]` & `[style]`)
    - Built-in color presets (`rose-pine-moon`, `catppuccin-mocha`, `tokyo-night`, `nord`, etc.).
    - Custom hexadecimal color overrides (accent, surface, background, text, borders).
    - Card dimensions, aspect ratios, and parallelogram shear angle (`card_shear`).
    - Neon bloom selection aura (`border_glow`, `glow_radius`).
    - ReelSmart-style directional motion blur (`motion_blur`, `motion_blur_strength`).
 
-3. **[[User Interface (`[ui]`)|User-Interface]]**
+3. **[[User Interface|User-Interface]]** (`[ui]`)
    - Top header bar toggles (monitor tabs, wallpaper titles, action buttons).
    - Card presentation options (selection borders, exclusion badges, unselected card dimming).
    - Focus and click behavior (`close_on_backdrop_click`, `close_on_focus_loss`).
    - **Customizable Hint Bar (`hint_bar_items`)**: Keywords, custom labels, and item ordering.
 
-4. **[[Keybinds & Hotkeys (`[keybinds]`)|Keybinds-and-Hotkeys]]**
+4. **[[Keybinds & Hotkeys|Keybinds-and-Hotkeys]]** (`[keybinds]`)
    - System-wide global summon hotkey (`toggle_gallery`) with Win32 `RegisterHotKey`.
    - In-app navigation, rapid scrolling, jump keys, and monitor cycling.
    - Modifier keys supported: `Ctrl`, `Alt`, `Shift`, `Win` / `Super`, and `Hyper`.
    - Complete list of recognized key names and virtual key codes.
 
-5. **[[Behavior Settings (`[behavior]`)|Behavior-Settings]]**
+5. **[[Behavior Settings|Behavior-Settings]]** (`[behavior]`)
    - Multi-monitor cursor tracking (`follow_cursor`).
    - Initial visibility state of excluded wallpapers (`show_excluded`).
    - Stock demo project filtering (`include_default_projects`).
 
-6. **[[Dual-Layer Hiding System (`[excluded_wallpapers]` & `[disabled_wallpapers]`)|Dual-Layer-Hiding]]**
+6. **[[Dual-Layer Hiding System|Dual-Layer-Hiding]]** (`[excluded_wallpapers]` & `[disabled_wallpapers]`)
    - Understanding **Layer 1 (Soft-Hidden)**: In-app toggling (`x`) and reveal (`h`) for NSFW or situational wallpapers.
    - Understanding **Layer 2 (Permanently Disabled)**: Config-only hard blocking for incompatible aspect ratios or broken wallpapers.
    - Per-monitor configurations and global wildcards (`"global"` / `"*"`).
